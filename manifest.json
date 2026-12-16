@@ -39,10 +39,10 @@
     {
       "id": "presetmaker",
       "name": "Preset Maker",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "tagline": "Drop a loop or a preset, get a ready preset for Vital, Surge XT, Serum 2 or PHAZE, settings for 10 synths, and the closest presets you own.",
-      "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/presetmaker/PresetMaker-0.2.0-mac.zip",
-      "notes": "Preset Maker 0.2.0\n- Real preset files for Vital, Surge XT, Serum 2 and PHAZE: put Preset Maker on the synth's track and drag the DRAG PRESET tile onto the synth,\n  or press SAVE TO <synth> to put it in the synth's User presets (never replaces an existing preset).\n- PHAZE by Smylz added as a 10th synth.\n- Drop audio anywhere on the window; Splice and browser drops work.\n- Serum 2: LFO routings read correctly, and exported presets carry the amp-envelope and filter routings Serum's Init patch lacks.\n- No network calls, no AI: measurement and math only."
+      "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/presetmaker/PresetMaker-0.2.1-mac.zip",
+      "notes": "Preset Maker 0.2.1\n- A silent capture or silent audio file is refused with a hint, instead of making a preset that plays nothing.\n  CAPTURE records what reaches Preset Maker: put it on the track that plays the sound, or drop the clip onto the window.\n\nPreset Maker 0.2.0\n- Real preset files for Vital, Surge XT, Serum 2 and PHAZE: put Preset Maker on the synth's track and drag the DRAG PRESET tile onto the synth,\n  or press SAVE TO <synth> to put it in the synth's User presets (never replaces an existing preset).\n- PHAZE by Smylz added as a 10th synth.\n- Drop audio anywhere on the window; Splice and browser drops work.\n- Serum 2: LFO routings read correctly, and exported presets carry the amp-envelope and filter routings Serum's Init patch lacks.\n- No network calls, no AI: measurement and math only."
     }
   ]
 }
