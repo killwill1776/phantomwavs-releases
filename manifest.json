@@ -1,7 +1,7 @@
 {
   "hub": {
-    "version": "1.4.0",
-    "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/hub/PHANTOMWAVS-Hub-1.4.0-mac.zip"
+    "version": "1.5.0",
+    "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/hub/PHANTOMWAVS-Hub-1.5.0-mac.zip"
   },
   "products": [
     {
@@ -35,6 +35,14 @@
       "tagline": "OP-1 style vocal sampler: your vox library, tape, grain, warp and ear candy.",
       "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/hazeltape/Hazeltape-0.7.0-mac.zip",
       "notes": "Hazeltape 0.7.0 (PHANTOMWAVS)\n- VOX LIBRARY: LOAD opens every vocal pack on your Mac, sorted into Acapellas, Ad Libs, Chants & Choirs, Vocal Chops,\n  Phrases & Hooks, Vocal Loops, One Shots and Vox FX. Search by name, pack, key or BPM. Click to load + hear it,\n  < > next to LOAD steps through without opening the library. FILE... picks any file or folder.\n- TAPE: drive, wow, flutter, age, hiss and TAPE STOP.\n- FILTER: ladder or SVF low-pass, band, high-pass, with drive and analog drift.\n- MOD: two LFOs (sine, triangle, saw, square, random) with a target each: cutoff, wow, grain, warp, volume and more.\n- CAPTURE: record from Hazeltape's side-chain (or your mic in the app). Everything coming in is kept 30 s -\n  GRAB the last 4/8/15/30 s after it happens. Takes save to Music > PHANTOMWAVS > Hazeltape Captures.\n- PERFORM: XY pad (left/right = DJ filter, up = tape), CHOP REPEAT 1/4 1/8 1/16 at song tempo, MEMO 1/2 snapshots.\n- GRAIN page switches to Grain mode so the grain knobs always do something.\n\nHazeltape 0.6\n- FX page: WARP (one-knob vocal tricks, A/B), PITCH (two pitch-shifting heads), SMASH (parallel compression).\n- Every loop warps to tempo (Repitch / Stretch / Beats) or stays free. Real piano keyboard, OP-1 style faceplate."
+    },
+    {
+      "id": "presetmaker",
+      "name": "Preset Maker",
+      "version": "0.1.0",
+      "tagline": "Drop a loop or a preset, get the settings for 9 synths and the closest presets you own.",
+      "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/presetmaker/PresetMaker-0.1.0-mac.zip",
+      "notes": "Preset Maker 0.1.0\n- First plugin release (AU, VST3, Standalone). Same engine as the Preset Maker tool, rewritten in C++: no Python needed.\n- Drop an audio file (WAV, AIFF, MP3, M4A, FLAC, CAF) or a preset (Serum 2, Vital, Surge XT, Serum 1, Massive X/XL .nksf),\n  or press CAPTURE and play the track in Live (up to 60 s; takes go to ~/Music/PHANTOMWAVS/Preset Maker Captures).\n- Settings sheet for Serum, Serum 2, Massive X, Massive XL, Vital, Surge XT, Ableton Wavetable, Drift and Operator.\n- The 10 closest presets in your installed libraries; click one to show it in Finder.\n- Audio passes through untouched. The plugin makes no network calls and never changes your preset folders."
     }
   ]
 }
