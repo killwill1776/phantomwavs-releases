@@ -39,10 +39,10 @@
     {
       "id": "presetmaker",
       "name": "Preset Maker",
-      "version": "0.1.0",
-      "tagline": "Drop a loop or a preset, get the settings for 9 synths and the closest presets you own.",
-      "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/presetmaker/PresetMaker-0.1.0-mac.zip",
-      "notes": "Preset Maker 0.1.0\n- First plugin release (AU, VST3, Standalone). Same engine as the Preset Maker tool, rewritten in C++: no Python needed.\n- Drop an audio file (WAV, AIFF, MP3, M4A, FLAC, CAF) or a preset (Serum 2, Vital, Surge XT, Serum 1, Massive X/XL .nksf),\n  or press CAPTURE and play the track in Live (up to 60 s; takes go to ~/Music/PHANTOMWAVS/Preset Maker Captures).\n- Settings sheet for Serum, Serum 2, Massive X, Massive XL, Vital, Surge XT, Ableton Wavetable, Drift and Operator.\n- The 10 closest presets in your installed libraries; click one to show it in Finder.\n- Audio passes through untouched. The plugin makes no network calls and never changes your preset folders."
+      "version": "0.2.0",
+      "tagline": "Drop a loop or a preset, get a ready preset for Vital, Surge XT, Serum 2 or PHAZE, settings for 10 synths, and the closest presets you own.",
+      "url": "https://raw.githubusercontent.com/killwill1776/phantomwavs-releases/main/releases/presetmaker/PresetMaker-0.2.0-mac.zip",
+      "notes": "Preset Maker 0.2.0\n- Real preset files for Vital, Surge XT, Serum 2 and PHAZE: put Preset Maker on the synth's track and drag the DRAG PRESET tile onto the synth,\n  or press SAVE TO <synth> to put it in the synth's User presets (never replaces an existing preset).\n- PHAZE by Smylz added as a 10th synth.\n- Drop audio anywhere on the window; Splice and browser drops work.\n- Serum 2: LFO routings read correctly, and exported presets carry the amp-envelope and filter routings Serum's Init patch lacks.\n- No network calls, no AI: measurement and math only."
     }
   ]
 }
